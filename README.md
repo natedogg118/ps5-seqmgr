@@ -34,8 +34,10 @@ Once running:
 - **Conflict & Order Rules**: Define **Mutual Exclusion** (blocks conflicting payloads in the same sequence or when one is already running) and **Prerequisite** rules in Settings.
 
 ## Disclaimer
-- **Firmware Compatibility**: This software has **only been tested on PS5 firmware 13.42**. Behavior on other firmware versions is unverified.
-- **No Warranty / Use at Your Own Risk**: Efforts have been made to detect and avoid payload conflicts, duplicate loads, and unsafe states, but **your use of this software is strictly at your own risk**. The author is not liable for any crashes, kernel panics, data loss, or damage caused by this software.
+- **Firmware Compatibility**: This software has **only been tested on PS5 firmware 13.42**. Behavior on other firmware versions is unverified and may cause instability.
+- **No Warranty / Use at Your Own Risk**: Efforts have been made to detect and avoid payload conflicts, duplicate loads, and unsafe states, but **your use of this software is strictly at your own risk**. Provided "as is" without warranty of any kind (see [LICENSE](LICENSE)). The author is not liable for any crashes, kernel panics, data loss, or damage caused by this software.
+- **Backups**: Always back up your save data and configuration files before running payloads or editing payload configurations.
+- **No Affiliation / Lawful Use**: This project is an independent homebrew utility and is not affiliated with, endorsed by, or associated with Sony Interactive Entertainment. It is intended strictly for lawful homebrew and system management on consoles you own.
 
 ## Credits
 - **[itsPLK](https://github.com/itsPLK)** — huge inspiration for this project; SEQMGR integrates directly with [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) and takes design inspiration from it.
