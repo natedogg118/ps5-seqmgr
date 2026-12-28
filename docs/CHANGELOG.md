@@ -1,0 +1,11 @@
+# SEQMGR changes
+
+## 2026-12-28
+
+* Codex, following the user’s browser setup request. Added a double-click offline launcher and SHA-256 fingerprint display for browser verification. Deployment paused at the user’s request. See [browser setup](LAN.md).
+
+* Codex, at the user's request. Replaced the Mac proxy and PSK listener with direct HTTPS at the console IP. Added a single-key unlock page, time-limited browser sessions, sign-out, rate limiting, offline certificate preparation and local integration tests. Rebuilt locally without deploying or changing trust settings. See [browser setup](LAN.md).
+
+* Codex, at the user's request. Added optional key-only TLS access for the Mac, retained the loopback UI and existing safety checks, and tested the encrypted connection and revocation locally. No console deployment. See [Mac access](LAN.md).
+
+* Codex, following the SEQMGR source review and user request. Reworked serialization, record bounds, run ownership, HTTP framing, local-only access, readiness tracking, sequence validation, cancellation, launch status, tile ownership and responsive controls. Added host, browser and ELF tests and isolated the SDK dynamic table at link time. Local build only. See [safety build notes](SEQMGR.md).

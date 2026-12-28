@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+*.o
+*.elf
+*.tmp
+seqmgr.ld
+
+# Local SDK & tools
+sdk/
+
+# Backups & archives
+*.bak-*
+*.zip
+*.tar.gz
+
+# OS / Editor
+.DS_Store
+node_modules/
+tests/node_modules/
