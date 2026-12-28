@@ -33,6 +33,10 @@ Once running:
 - **Launch Game**: Optionally append one installed PS5/PS4 title as the final step of a sequence (with a 3-second confirmation window before launch).
 - **Conflict & Order Rules**: Define **Mutual Exclusion** (blocks conflicting payloads in the same sequence or when one is already running) and **Prerequisite** rules in Settings.
 
+## Disclaimer
+- **Firmware Compatibility**: This software has **only been tested on PS5 firmware 13.42**. Behavior on other firmware versions is unverified.
+- **No Warranty / Use at Your Own Risk**: Efforts have been made to detect and avoid payload conflicts, duplicate loads, and unsafe states, but **your use of this software is strictly at your own risk**. The author is not liable for any crashes, kernel panics, data loss, or damage caused by this software.
+
 ## Credits
 - **[itsPLK](https://github.com/itsPLK)** — huge inspiration for this project; SEQMGR integrates directly with [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) and takes design inspiration from it.
 - [John Törnblom](https://github.com/john-tornblom) — for the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk).
