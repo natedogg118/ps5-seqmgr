@@ -1,5 +1,9 @@
 # SEQMGR changes
 
+## 2026-12-29
+
+* Antigravity, at the user's request. Converted `assets/icon0.png` and the embedded `ICON0_PNG` in `src/icon_data.h` to a circular 256×256 RGBA PNG with transparent corners (matching ShadowMount+'s ~98.4% circle diameter) and rebuilt `seqmgr.elf` locally. Console tile update awaiting user approval.
+
 ## 2026-12-28
 
 * Codex, following the user’s browser setup request. Added a double-click offline launcher and SHA-256 fingerprint display for browser verification. Deployment paused at the user’s request. See [browser setup](LAN.md).
