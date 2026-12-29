@@ -1,5 +1,9 @@
 # SEQMGR changes
 
+## 2026-12-30
+
+* Claude Code, at the user's request. Added the Ko-fi link to `README.md` and `.github/FUNDING.yml`. No code change.
+
 ## 2026-12-29
 
 * Antigravity, at the user's request. Converted `assets/icon0.png` and the embedded `ICON0_PNG` in `src/icon_data.h` to a circular 256×256 RGBA PNG with transparent corners (matching ShadowMount+'s ~98.4% circle diameter) and rebuilt `seqmgr.elf` locally. Console tile update awaiting user approval.

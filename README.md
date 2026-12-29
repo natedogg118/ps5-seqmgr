@@ -39,6 +39,9 @@ Once running:
 - **Backups**: Always back up your save data and configuration files before running payloads or editing payload configurations.
 - **No Affiliation / Lawful Use**: This project is an independent homebrew utility and is not affiliated with, endorsed by, or associated with Sony Interactive Entertainment. It is intended strictly for lawful homebrew and system management on consoles you own.
 
+## Support
+If SEQMGR is useful to you, you can support its development on [Ko-fi](https://ko-fi.com/natedogg118).
+
 ## Credits
 - **[itsPLK](https://github.com/itsPLK)** — huge inspiration for this project; SEQMGR integrates directly with [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) and takes design inspiration from it.
 - [John Törnblom](https://github.com/john-tornblom) — for the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk).
