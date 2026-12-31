@@ -1,5 +1,6 @@
 #define SEQMGR_HOST_TEST 1
 #include "../src/seqmgr.c"
+#include "../src/tile_png.h" /* The app does not include it now. Test it directly. */
 #include <assert.h>
 int sceKernelSendNotificationRequest(int a, notify_request_t *b, size_t c, int d) { return -1; }
 int sceKernelLoadStartModule(const char *p, size_t n, const void *a, uint32_t f, void *b, int *c) {
@@ -58,10 +59,8 @@ int main(void) {
     k.ki_structsize = sizeof k;
     memset(k.ki_comm, 'X', sizeof k.ki_comm);
     assert(!parse_snapshot(&ps, (unsigned char *)&k, sizeof k));
-    assert(!valid_tile("SEQM00001") && !valid_tile("SEQM00020") && valid_tile("SEQM00019"));
-    assert(!valid_label("ü") && valid_label("CODE+1"));
     assert(!valid_tid("NPXS12345") && !valid_tid("SEQM00012") && valid_tid("PPSA12345"));
-    puts("PASS malformed process data, game blocking and title/shortcut boundaries");
+    puts("PASS malformed process data, game blocking and title boundaries");
     mandatory_rules();
     Sequence q = {.id = "test", .name = "Test", .step_count = 1, .steps = {{"repo/neoenabler@1234", 0}}};
     assert(validate_plan(&q, NULL, true));

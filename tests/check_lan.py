@@ -87,8 +87,11 @@ def check(root):
         assert req()[0]==200 and b'id="key"' in req()[1]
         assert req(headers={"Host":"untrusted.test"})[0]==403
         assert req("/run?id=test")[0]==200 and b'id="key"' in req("/run?id=test")[1]
-        for route in ["/api/state","/api/run/status","/api/session","/api/processes","/app.js","/icon.png"]:
+        for route in ["/api/state","/api/run/status","/api/session","/api/processes","/app.js"]:
             assert req(route)[0]==401,route
+        # browser_auth.h serves the app icon without a sign-in on purpose.
+        for route in ["/icon.png","/favicon.ico"]:
+            assert req(route)[0]==200 and req(route)[1][:8]==b"\x89PNG\r\n\x1a\n",route
         assert req("/api/run","id=x",{"Origin":origin})[0]==401
         print("PASS browser TLS chain and IP, plaintext denied, all dashboard data gated",flush=True)
         login={"Origin":origin,"X-Seqmgr-Login":"1","Content-Type":"text/plain"}

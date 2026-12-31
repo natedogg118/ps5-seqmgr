@@ -9,6 +9,13 @@ struct kinfo_proc {
     int ki_structsize, ki_pid, ki_rssize;
     char ki_comm[20];
 };
+#ifndef SEQMGR_TEST_LAN
+/* lan.h leaves out its state in host tests. The listener is closed, so no pairing code is shown. */
+static struct {
+    int listener;
+    char pair_code[8];
+} lan = {.listener = -1};
+#endif
 #define CTL_KERN 1
 #define KERN_PROC 2
 #define KERN_PROC_PROC 3

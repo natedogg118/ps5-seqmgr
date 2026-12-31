@@ -1,5 +1,9 @@
 # SEQMGR changes
 
+## 2027-01-01
+
+* Claude Code, at the user's request. Fixed `tests/run_host.sh`, which did not compile after the LAN and tile changes of 28 December. `tests/platform.h` now has a stand-in for the `lan` state, `tests/host.c` includes `src/tile_png.h` directly, and the checks for the removed `valid_tile` and `valid_label` functions are gone. No app code change. `tests/run_lan.sh` compiles again too. `tests/check_lan.py` now expects `/icon.png` and `/favicon.ico` to be public, as `src/browser_auth.h` intends.
+
 ## 2026-12-30
 
 * Claude Code, at the user's request. Added the Ko-fi link to `README.md` and `.github/FUNDING.yml`. No code change.
